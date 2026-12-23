@@ -1,17 +1,13 @@
+<!-- Akash Kumar | Analytics & BI Portfolio -->
 <div align="center">
 
-# Akash Kumar
+<img src="./assets/analytics-banner.svg" width="100%" alt="Akash Kumar — Data Analytics and Business Intelligence | SQL Server, Power BI, Excel, Python"/>
 
-### Data Analytics · Business Intelligence · Dashboard Development
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akash82945?tab=repositories)
+[![Dashboard](https://img.shields.io/badge/VIEW_DASHBOARD-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash82945)
 
-**Turning raw data into clear, actionable business insights.**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-[Featured Projects](#featured-projects) · [Technical Skills](#technical-skills) · [LinkedIn](https://www.linkedin.com/in/akash82945)
+[About](#about-me) • [Featured Projects](#featured-projects) • [Dashboard Gallery](#dashboard-gallery) • [Technical Skills](#technical-skills)
 
 </div>
 
@@ -19,87 +15,210 @@
 
 ## About Me
 
-I am a B.Tech student and aspiring **Data Analyst and BI Developer** with hands-on project experience in SQL, Power BI, Excel and Python. I build analytical workflows that connect data preparation, business metrics, visualization and reporting.
+I am **Akash Kumar**, a B.Tech student and aspiring **Data Analyst & BI Developer**. My portfolio focuses on building end-to-end analytics workflows with SQL, Power BI, Excel and Python — from preparing data to communicating meaningful business findings.
 
-- **Business intelligence:** Sales performance, profitability, customer and product analytics
-- **Data analytics:** Data cleaning, exploratory analysis, KPI development and data storytelling
-- **Current learning focus:** Advanced SQL, DAX, data modeling and demand forecasting
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Business Intelligence**
+
+- Sales & profitability analytics
+- KPI reporting and dashboard development
+- Dimensional data modeling and DAX
+
+</td>
+<td width="50%" valign="top">
+
+**Data Analytics**
+
+- SQL-based data analysis
+- Data cleaning, EDA and visualization
+- Customer analysis and demand forecasting
+
+</td>
+</tr>
+</table>
+
+---
 
 ## Featured Projects
 
 ### AdventureWorks Business Analytics & Demand Forecasting
 
-**SQL Server · Power BI · Excel · DAX · Power Query**
+![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-2563EB?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-0F766E?style=flat-square)
 
-A collaborative final-year academic case study using Microsoft AdventureWorksDW2022 sample data. The project explores sales performance, profitability across channels, customer and product trends, and historical sales-unit forecasts.
+**Flagship project · Collaborative final-year academic case study**
 
+An integrated business intelligence project that examines sales performance, customer behavior, product profitability and historical demand using Microsoft's AdventureWorksDW2022 sample data warehouse.
+
+<div align="center">
 <table>
 <tr>
-<td align="center"><b>121,253</b><br/>Sales lines analyzed</td>
-<td align="center"><b>$109.81M</b><br/>Historical revenue analyzed</td>
-<td align="center"><b>11</b><br/>SQL scripts</td>
-<td align="center"><b>7</b><br/>Dashboard previews</td>
+<td align="center" width="25%"><h3>121,253</h3><sub>Sales lines analyzed</sub></td>
+<td align="center" width="25%"><h3>$109.81M</h3><sub>Historical revenue analyzed</sub></td>
+<td align="center" width="25%"><h3>11</h3><sub>SQL scripts</sub></td>
+<td align="center" width="25%"><h3>7</h3><sub>Dashboard previews</sub></td>
 </tr>
 </table>
-
 <a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics">
-<img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Sales.png" width="100%" alt="Sales analytics dashboard from the AdventureWorks academic project"/>
+<img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Sales.png" width="100%" alt="AdventureWorks sales analytics dashboard"/>
 </a>
+</div>
 
-The project includes dimensional modeling, DAX measures, SQL-based analysis, Power BI reporting and Excel ETS forecasting. Figures above are documented results from the historical sample dataset, not revenue generated for a client.
+**Business question:** Which sales channels drive revenue, and which generate the most gross profit? The project compares channel performance and examines how reporting and forecasting can support planning decisions.
 
-**[Explore project →](https://github.com/Akash82945/AdventureWorks-Business-Analytics)** · [Web dashboard demo](https://akash82945.github.io/AdventureWorks-Business-Analytics/) · [SQL scripts](https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/sql) · [Dashboard gallery](https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/screenshots)
+**Deliverables:** SQL analysis, Power BI dashboard previews, Excel forecasting, data quality documentation and a browser-based dashboard demonstration.
+
+> The figures represent reported historical results from the academic sample dataset, not revenue generated for a client.
+
+[![Case Study](https://img.shields.io/badge/VIEW_CASE_STUDY-172B4D?style=for-the-badge&logo=github)](https://github.com/Akash82945/AdventureWorks-Business-Analytics)
+[![Web Demo](https://img.shields.io/badge/OPEN_WEB_DEMO-0F766E?style=for-the-badge)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+[![SQL Library](https://img.shields.io/badge/SQL_LIBRARY-1D4ED8?style=for-the-badge)](https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/sql)
 
 ---
 
-### E-Commerce Sales Analytics
+### Additional Analytics Projects
 
-**Python · SQL · Pandas · Data Visualization**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An e-commerce analytics portfolio project focused on transactional data, sales trends, product performance and RFM customer segmentation. The project documents analytical recommendations and uses generated practice data.
+#### E-Commerce Sales Analytics
 
-**[Explore project →](https://github.com/Akash82945/E-Commerce-Sales-Analytics)**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
 
-### Sales Analytics with Python
+Explores e-commerce transactions and customer behavior using generated practice data.
 
-**Python · Pandas · NumPy · Matplotlib**
+- Revenue and product performance
+- Customer segmentation with RFM
+- Analytical SQL queries
+- Business recommendations
 
-A sales analytics workflow covering data cleaning, exploratory data analysis, revenue trends, product and customer performance, KPI calculations and automated executive business reporting.
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-172B4D?style=flat-square&logo=github)](https://github.com/Akash82945/E-Commerce-Sales-Analytics)
 
-**[Explore project →](https://github.com/Akash82945/Data-Analysis-Projects)**
+</td>
+<td width="50%" valign="top">
 
-### Python Practice Programs
+#### Sales Analytics with Python
 
-A supporting learning repository covering Python fundamentals, functions, data structures, file handling and object-oriented programming.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F766E?style=flat-square)
 
-**[Explore practice repository →](https://github.com/Akash82945/python-practice-programs)**
+Transforms transactional sales data into visual reports and business metrics.
+
+- Data cleaning and exploratory analysis
+- Monthly revenue and category trends
+- Customer and product performance
+- Automated executive reporting
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-172B4D?style=flat-square&logo=github)](https://github.com/Akash82945/Data-Analysis-Projects)
+
+</td>
+</tr>
+</table>
+
+**Supporting repository:** [Python Practice Programs](https://github.com/Akash82945/python-practice-programs) — Python fundamentals, functions, data structures, file handling and OOP.
+
+---
+
+## Dashboard Gallery
+
+Selected visuals from my actual analytics repositories.
+
+<table>
+<tr>
+<td align="center" width="50%">
+<b>Customer Analytics · Power BI</b><br/>
+<a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/screenshots">
+<img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Customer.png" width="100%" alt="Customer analytics dashboard"/>
+</a>
+</td>
+<td align="center" width="50%">
+<b>Demand Forecasting · Excel & BI</b><br/>
+<a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/screenshots">
+<img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Demand_Forcast.png" width="100%" alt="Demand forecasting dashboard"/>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<b>Business Dashboard · Excel</b><br/>
+<a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/screenshots">
+<img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Excel_DashBoard.png" width="100%" alt="Excel business dashboard"/>
+</a>
+</td>
+<td align="center" width="50%">
+<b>Sales Analysis · Python</b><br/>
+<a href="https://github.com/Akash82945/Data-Analysis-Projects/tree/main/01-sales-analysis/visuals">
+<img src="https://raw.githubusercontent.com/Akash82945/Data-Analysis-Projects/main/01-sales-analysis/visuals/DashBoard.png" width="100%" alt="Python sales analytics dashboard"/>
+</a>
+</td>
+</tr>
+</table>
+
+---
 
 ## Technical Skills
 
-| Area | Tools & competencies |
+<div align="center">
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+| Area | Tools & Competencies |
 | :--- | :--- |
-| Business Intelligence | Power BI, DAX, Power Query, dashboard design, KPI reporting |
-| Databases & SQL | SQL Server, SSMS, MySQL, data extraction, analytical queries |
-| Spreadsheet Analytics | Microsoft Excel, PivotTables, spreadsheet reporting, ETS forecasting |
-| Python Analytics | Python, Pandas, NumPy, Matplotlib, Plotly |
-| Analytical Methods | Data cleaning, data quality, EDA, dimensional modeling, trend analysis |
-| Development Tools | Git, GitHub, VS Code |
+| **Business Intelligence** | Power BI, DAX, Power Query, data modeling, KPI reporting |
+| **Database Analytics** | SQL Server, SSMS, MySQL, analytical SQL queries |
+| **Spreadsheet Analytics** | Excel, PivotTables, business reporting, ETS forecasting |
+| **Python Analytics** | Pandas, NumPy, Matplotlib, Plotly |
+| **Analytical Methods** | Data cleaning, EDA, data quality, trends and segmentation |
+| **Development Tools** | Git, GitHub, VS Code |
 
 ## Analytics Workflow
 
-**Business question → Data preparation → Analysis → Visualization → Insights → Recommendations**
+```mermaid
+flowchart LR
+    A[Business Question] --> B[Data Preparation]
+    B --> C[SQL & Analysis]
+    C --> D[Model & KPIs]
+    D --> E[Dashboard]
+    E --> F[Business Insights]
+    style A fill:#172B4D,color:#fff,stroke:#172B4D
+    style B fill:#155E75,color:#fff,stroke:#155E75
+    style C fill:#1D4ED8,color:#fff,stroke:#1D4ED8
+    style D fill:#0F766E,color:#fff,stroke:#0F766E
+    style E fill:#B8860B,color:#fff,stroke:#B8860B
+    style F fill:#172B4D,color:#fff,stroke:#172B4D
+```
 
-I aim to make each portfolio project understandable, reproducible and grounded in its dataset, with clear documentation of the methodology and limitations.
+## Current Learning Focus
 
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/akash82945)
-- [GitHub repositories](https://github.com/Akash82945?tab=repositories)
-- [Business analytics dashboard demo](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+- Advanced SQL and analytical problem-solving
+- DAX measures and BI data modeling
+- Dashboard design and data storytelling
+- Forecast evaluation and business reporting
 
 ---
 
 <div align="center">
+
+## Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash82945)
+[![GitHub](https://img.shields.io/badge/GitHub-172B4D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akash82945?tab=repositories)
+[![Analytics Dashboard](https://img.shields.io/badge/Analytics_Portfolio-0F766E?style=for-the-badge)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
 
 **Data → Insights → Decisions**
 
