@@ -1,118 +1,106 @@
-
 <div align="center">
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:1A1B27,100:000000&text=AKASH%20KUMAR&fontColor=36BCF7&fontSize=55&animation=twinkling"/>
-</p>
-### ⚫ DATA ANALYTICS • PYTHON DEVELOPMENT • MACHINE LEARNING ⚫
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=2500&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=Building+Data-Driven+Solutions;Python+Developer;Future+Data+Analyst;Machine+Learning+Explorer;Open+For+Internships" />
+# Akash Kumar
+
+### Data Analytics · Business Intelligence · Dashboard Development
+
+**Turning raw data into clear, actionable business insights.**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+[Featured Projects](#featured-projects) · [Technical Skills](#technical-skills) · [LinkedIn](https://www.linkedin.com/in/akash82945)
 
 </div>
 
 ---
 
-## ⚡ SYSTEM PROFILE
+## About Me
 
-## 🚀 About Me
+I am a B.Tech student and aspiring **Data Analyst and BI Developer** with hands-on project experience in SQL, Power BI, Excel and Python. I build analytical workflows that connect data preparation, business metrics, visualization and reporting.
 
-## ⚡ Quick Facts
+- **Business intelligence:** Sales performance, profitability, customer and product analytics
+- **Data analytics:** Data cleaning, exploratory analysis, KPI development and data storytelling
+- **Current learning focus:** Advanced SQL, DAX, data modeling and demand forecasting
 
-🔭 Currently Working On: Sales Analytics Dashboard
+## Featured Projects
 
-🌱 Learning: Advanced SQL & Power BI
+### AdventureWorks Business Analytics & Demand Forecasting
 
-💻 Programming: Python, SQL, C++
+**SQL Server · Power BI · Excel · DAX · Power Query**
 
-📊 Analytics: Power BI, Excel, Pandas, NumPy
+A collaborative final-year academic case study using Microsoft AdventureWorksDW2022 sample data. The project explores sales performance, profitability across channels, customer and product trends, and historical sales-unit forecasts.
 
-🤖 AIML Student
+<table>
+<tr>
+<td align="center"><b>121,253</b><br/>Sales lines analyzed</td>
+<td align="center"><b>$109.81M</b><br/>Historical revenue analyzed</td>
+<td align="center"><b>11</b><br/>SQL scripts</td>
+<td align="center"><b>7</b><br/>Dashboard previews</td>
+</tr>
+</table>
 
-🚀 Open to Internship Opportunities
----
+<a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics">
+<img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Sales.png" width="100%" alt="Sales analytics dashboard from the AdventureWorks academic project"/>
+</a>
 
-## 🛠 TECH ARSENAL
+The project includes dimensional modeling, DAX measures, SQL-based analysis, Power BI reporting and Excel ETS forecasting. Figures above are documented results from the historical sample dataset, not revenue generated for a client.
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark"/>
-</p>
-
-| Category         | Technologies                    |
-| ---------------- | ------------------------------- |
-| Programming      | Python, C, C++                  |
-| Analytics        | Pandas, NumPy, SQL              |
-| Visualization    | Power BI, Excel, Matplotlib     |
-| Machine Learning | Scikit-Learn                    |
-| Tools            | Git, GitHub, VS Code            |
-| AI Tools         | ChatGPT, Claude, Gemini, Cursor |
-
----
-
-## 🚀 FEATURED PROJECTS
-
-🔹 Binance Futures Trading Bot
-
-🔹 Face Recognition Attendance System
-
-🔹 Student Result Prediction System
-
-🔹 Sales Analytics Dashboard
-
-🔹 Python Practice Repository
-
-🔹 Web Scraper
+**[Explore project →](https://github.com/Akash82945/AdventureWorks-Business-Analytics)** · [Web dashboard demo](https://akash82945.github.io/AdventureWorks-Business-Analytics/) · [SQL scripts](https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/sql) · [Dashboard gallery](https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/screenshots)
 
 ---
 
-## 📊 GITHUB ANALYTICS
+### E-Commerce Sales Analytics
 
-<p align="center">
+**Python · SQL · Pandas · Data Visualization**
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Akash82945&show_icons=true&theme=github_dark&hide_border=true"/>
+An e-commerce analytics portfolio project focused on transactional data, sales trends, product performance and RFM customer segmentation. The project documents analytical recommendations and uses generated practice data.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash82945&layout=compact&theme=github_dark&hide_border=true"/>
+**[Explore project →](https://github.com/Akash82945/E-Commerce-Sales-Analytics)**
 
-</p>
+### Sales Analytics with Python
 
-<p align="center">
+**Python · Pandas · NumPy · Matplotlib**
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akash82945&theme=github-dark-blue&hide_border=true"/>
+A sales analytics workflow covering data cleaning, exploratory data analysis, revenue trends, product and customer performance, KPI calculations and automated executive business reporting.
 
-</p>
+**[Explore project →](https://github.com/Akash82945/Data-Analysis-Projects)**
 
----
+### Python Practice Programs
 
-## 🎯 CURRENT MISSION
+A supporting learning repository covering Python fundamentals, functions, data structures, file handling and object-oriented programming.
 
-* Advanced SQL
-* Power BI Dashboards
-* Data Analytics Projects
-* Machine Learning Models
-* Business Intelligence Solutions
+**[Explore practice repository →](https://github.com/Akash82945/python-practice-programs)**
 
----
+## Technical Skills
 
-## 🌐 CONNECT
+| Area | Tools & competencies |
+| :--- | :--- |
+| Business Intelligence | Power BI, DAX, Power Query, dashboard design, KPI reporting |
+| Databases & SQL | SQL Server, SSMS, MySQL, data extraction, analytical queries |
+| Spreadsheet Analytics | Microsoft Excel, PivotTables, spreadsheet reporting, ETS forecasting |
+| Python Analytics | Python, Pandas, NumPy, Matplotlib, Plotly |
+| Analytical Methods | Data cleaning, data quality, EDA, dimensional modeling, trend analysis |
+| Development Tools | Git, GitHub, VS Code |
 
-💼 LinkedIn → https://www.linkedin.com/in/akash82945
+## Analytics Workflow
 
-💻 GitHub → https://github.com/Akash82945
+**Business question → Data preparation → Analysis → Visualization → Insights → Recommendations**
 
-📧 Email → [akashkumar9576386319@gmail.com](mailto:akashkumar9576386319@gmail.com)
+I aim to make each portfolio project understandable, reproducible and grounded in its dataset, with clear documentation of the methodology and limitations.
 
-<!-- Snake Game Repo View -->
+## Connect
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+- [LinkedIn](https://www.linkedin.com/in/akash82945)
+- [GitHub repositories](https://github.com/Akash82945?tab=repositories)
+- [Business analytics dashboard demo](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
 
 ---
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=Akash82945\&style=for-the-badge\&color=000000)
-
-### 🖤 DATA • ANALYTICS • PYTHON • AI 🖤
-
-*"Without data, you're just another person with an opinion."*
+**Data → Insights → Decisions**
 
 </div>
