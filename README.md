@@ -3,7 +3,7 @@
 
 <img src="./assets/analytics-banner.svg" width="100%" alt="Akash Kumar — Data Analytics and Business Intelligence | SQL Server, Power BI, Excel, Python"/>
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akash82945?tab=repositories)
+[![Repositories](https://img.shields.io/badge/VIEW_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akash82945?tab=repositories)
 [![Dashboard](https://img.shields.io/badge/VIEW_DASHBOARD-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash82945)
 
@@ -70,7 +70,13 @@ An integrated business intelligence project that examines sales performance, cus
 </a>
 </div>
 
-**Business question:** Which sales channels drive revenue, and which generate the most gross profit? The project compares channel performance and examines how reporting and forecasting can support planning decisions.
+**Business question:** Which sales channels drive revenue, and which generate the most gross profit?
+
+**Key findings**
+
+- Resellers brought in about **73% of revenue** but **under 4% of gross profit**.
+- Bikes generated **$94.62M** of the **$109.81M** total revenue.
+- The Excel ETS demand forecast had an **11.58% MAPE** on a six-month holdout.
 
 **Deliverables:** SQL analysis, Power BI dashboard previews, Excel forecasting, data quality documentation and a browser-based dashboard demonstration.
 
@@ -131,7 +137,7 @@ Transforms transactional sales data into visual reports and business metrics.
 
 ## Dashboard Gallery
 
-Selected visuals from my actual analytics repositories.
+Dashboards and charts from my analytics projects. Select an image to see more.
 
 <table>
 <tr>
@@ -218,7 +224,7 @@ flowchart LR
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash82945)
 [![GitHub](https://img.shields.io/badge/GitHub-172B4D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akash82945?tab=repositories)
-[![Analytics Dashboard](https://img.shields.io/badge/Analytics_Portfolio-0F766E?style=for-the-badge)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
+[![Analytics Dashboard](https://img.shields.io/badge/Live_Dashboard-0F766E?style=for-the-badge)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
 
 **Data → Insights → Decisions**
 
