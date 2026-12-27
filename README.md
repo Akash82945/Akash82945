@@ -7,7 +7,7 @@
 [![LAUNCH DASHBOARD](https://img.shields.io/badge/LAUNCH_DASHBOARD-087F8C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akash82945.github.io/AdventureWorks-Business-Analytics/)
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash82945)
 
-[Profile](#professional-profile) · [Case Studies](#selected-case-studies) · [Dashboards](#dashboard-gallery) · [Technical Expertise](#technical-expertise)
+[Profile](#professional-profile) · [Case Studies](#selected-case-studies) · [Computer Vision](#computer-vision--full-stack-engineering) · [Dashboards](#dashboard-gallery) · [Technical Expertise](#technical-expertise)
 
 </div>
 
@@ -116,6 +116,28 @@ Builds a reproducible sales analysis workflow with data quality checks, revenue 
 </tr>
 </table>
 
+## Computer Vision & Full-Stack Engineering
+
+### [VisionRoll — Next Generation Smart Attendance System](https://github.com/Akash82945/VisionRoll-Next-Generation-Smart-Attendance-System-)
+
+**Academic project** · Computer vision and full-stack application development
+
+<a href="https://github.com/Akash82945/VisionRoll-Next-Generation-Smart-Attendance-System-"><img src="https://raw.githubusercontent.com/Akash82945/VisionRoll-Next-Generation-Smart-Attendance-System-/5e83586df7bbee21c10eb8dc74ac8fbde906cfaf/docs/assets/visionroll-banner.svg" width="100%" alt="VisionRoll smart attendance project: MTCNN, FaceNet, cosine matching and teacher review"/></a>
+
+**Python · FastAPI · MTCNN · FaceNet · PyTorch · OpenCV**
+
+VisionRoll is a local face-recognition attendance prototype with separate student and staff web portals. It combines webcam capture, pretrained face embeddings, gallery matching, attendance-session management and staff confirmation.
+
+- Face detection, alignment and embedding generation.
+- Role-based web portals and teacher-reviewed attendance workflow.
+- Local attendance records, summary analytics and CSV reporting.
+
+[![VIEW PROJECT](https://img.shields.io/badge/VIEW_PROJECT-6D4A9C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akash82945/VisionRoll-Next-Generation-Smart-Attendance-System-)
+[![SYSTEM OVERVIEW](https://img.shields.io/badge/SYSTEM_OVERVIEW-493766?style=for-the-badge)](https://github.com/Akash82945/VisionRoll-Next-Generation-Smart-Attendance-System-/blob/main/docs/assets/visionroll-overview.svg)
+[![HOW IT WORKS](https://img.shields.io/badge/HOW_IT_WORKS-8055B5?style=for-the-badge)](https://github.com/Akash82945/VisionRoll-Next-Generation-Smart-Attendance-System-/blob/main/docs/assets/visionroll-workflow.svg)
+
+> Educational prototype; biometric identification performance and security have not been independently validated.
+
 ## Dashboard Gallery
 
 <details>
@@ -167,6 +189,7 @@ Builds a reproducible sales analysis workflow with data quality checks, revenue 
 | **Spreadsheet Analytics** | Excel, PivotTables, business reporting, ETS forecasting |
 | **Python Analytics** | Pandas, NumPy, Matplotlib, Plotly, reporting automation |
 | **Analytical Methods** | Data quality, exploratory analysis, segmentation, trend analysis |
+| **Computer Vision & Web** | MTCNN, FaceNet, PyTorch, OpenCV, FastAPI (academic project) |
 | **Delivery & Documentation** | Git, GitHub, reproducible workflows, case studies, dashboard documentation |
 
 ### How I Approach Analytics
