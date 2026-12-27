@@ -55,8 +55,8 @@ An integrated BI solution using Microsoft's AdventureWorksDW2022 sample data war
 <td align="center" width="25%"><h2>11.58%</h2><sub>Six-month holdout MAPE</sub></td>
 </tr>
 </table>
-<a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics"><img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/main/screenshots/Executive.png" width="100%" alt="AdventureWorks executive business intelligence dashboard"/></a>
-<sub>Executive dashboard · Consolidated business performance and KPI reporting</sub>
+<a href="https://github.com/Akash82945/AdventureWorks-Business-Analytics"><img src="https://raw.githubusercontent.com/Akash82945/AdventureWorks-Business-Analytics/da94e158a42b1eb3ffc617deb4aaf83d13fa05d2/screenshots/Executive_Companion.png" width="100%" alt="AdventureWorks graphite and brass executive companion report"/></a>
+<sub>Executive companion report · Graphite & brass enterprise reporting · Derived from reported AdventureWorks aggregates</sub>
 </div>
 
 **Business question:** Does the highest-revenue sales channel also generate the most gross profit?
@@ -83,9 +83,11 @@ An integrated BI solution using Microsoft's AdventureWorksDW2022 sample data war
 
 ### E-Commerce Sales Analytics
 
-<a href="https://github.com/Akash82945/E-Commerce-Sales-Analytics"><img src="https://raw.githubusercontent.com/Akash82945/E-Commerce-Sales-Analytics/main/images/dashboard_overview.png" width="100%" alt="E-commerce analytics dashboard"/></a>
+<a href="https://github.com/Akash82945/E-Commerce-Sales-Analytics"><img src="https://raw.githubusercontent.com/Akash82945/E-Commerce-Sales-Analytics/6906aa5488e8a94d6001feb03de135524ad68c5c/images/dashboard_overview.png" width="100%" alt="E-commerce analytics dashboard"/></a>
 
 **Python · Pandas · SQL · Plotly**
+
+*Warm ivory, rose and terracotta retail analytics*
 
 Analyzes 1,000 synthetic orders with revenue trends, RFM segmentation, repeat purchasing and regional performance.
 
@@ -98,9 +100,11 @@ Analyzes 1,000 synthetic orders with revenue trends, RFM segmentation, repeat pu
 
 ### Sales Analytics with Python
 
-<a href="https://github.com/Akash82945/Data-Analysis-Projects"><img src="https://raw.githubusercontent.com/Akash82945/Data-Analysis-Projects/main/01-sales-analysis/visuals/DashBoard.png" width="100%" alt="Python sales analytics dashboard"/></a>
+<a href="https://github.com/Akash82945/Data-Analysis-Projects"><img src="https://raw.githubusercontent.com/Akash82945/Data-Analysis-Projects/f1c8c2a2121dde13fbdbd2fe9eb5e6fc0f59afc8/01-sales-analysis/visuals/DashBoard.png" width="100%" alt="Python sales analytics dashboard"/></a>
 
 **Python · Pandas · NumPy · Matplotlib**
+
+*Cool-blue financial reporting*
 
 Builds a reproducible sales analysis workflow with data quality checks, revenue KPIs, customer analysis and data visualizations.
 
@@ -113,6 +117,10 @@ Builds a reproducible sales analysis workflow with data quality checks, revenue 
 </table>
 
 ## Dashboard Gallery
+
+<details>
+<summary><b>Original AdventureWorks Power BI &amp; Excel dashboard screenshots</b></summary>
+
 
 <table>
 <tr>
@@ -138,6 +146,8 @@ Builds a reproducible sales analysis workflow with data quality checks, revenue 
 </table>
 
 [Explore the complete AdventureWorks dashboard collection →](https://github.com/Akash82945/AdventureWorks-Business-Analytics/tree/main/screenshots)
+
+</details>
 
 ## Technical Expertise
 
